@@ -1,6 +1,6 @@
 # Pipeline
 
-离线提取 Qwen3.5 MoE 的 token 级 expert 路由及指定 hook point 的 SAE 激活，并生成前端查询使用的摘要数据。提取流程须记录模型、tokenizer、SAE 和脚本版本。
+离线提取 Qwen3-30B-A3B-Base 的 token 级 expert 路由及指定 hook point 的 SAE 激活，并生成前端查询使用的摘要数据。提取流程须记录模型、tokenizer、SAE 和脚本版本。
 
 当前 `build_expert_contexts.py` 从 NPZ shard 和 `expert_summary.csv` 生成 Expert Contexts 所需索引：
 

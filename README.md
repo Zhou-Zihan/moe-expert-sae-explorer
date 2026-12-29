@@ -1,6 +1,6 @@
 # MoE Expert & SAE Explorer
 
-用于浏览语料在 Qwen3.5 MoE 各层、各 token 的 expert 路由与 SAE feature 激活的单页研究系统。
+用于浏览语料在 Qwen3-30B-A3B-Base 各层、各 token 的 expert 路由与 SAE feature 激活的单页研究系统。
 
 前端已建立与设计稿对应的单页分区框架。Data 区域已接入本地语料，展示模型参数、domain 多选与 Samples 搜索；样本短编号只用于显示，查询仍使用完整 ID。Expert Activation Heatmap 已接入单 token 的路由数据，Expert Contexts 展示所选层的 8 个 expert 及其跨样本高权重片段，SAE Features 展示所选 sample、token、layer 的 top-50 feature 与已有语义解释；Projection View 目前只有标题。激活数据与派生索引保存在本地，未提交到 Git。
 
